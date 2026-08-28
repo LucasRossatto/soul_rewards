@@ -460,10 +460,10 @@ export default function SoulRewardsLanding() {
       >
         <div data-pencil-name="div" className="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-center items-center bg-[#171717]">
           <div data-pencil-name="div" className="box-border w-[1209.22px] h-fit shrink-0 flex flex-col gap-[24.34px] p-[42px_0px_0px_0px] justify-start items-start">
-            <div className="box-border w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-center">
+            <div className="box-border  w-full h-fit shrink-0 flex flex-col gap-0 justify-start items-center">
               <div
                 data-pencil-name="Badge"
-                className="[box-sizing:content-box] w-[109.606px] h-[109.606px] shrink-0 flex flex-row gap-0 justify-center items-center bg-[#101828] [border-width:3px_3px_3px_3px] [border-style:solid] [border-color:transparent] [border-image:conic-gradient(from_0deg_at_50%_50%,_#5360ff_0%,_#ffbf36_50%,_#5360ff_100%)_1] [margin:-1.5px_-1.5px_-1.5px_-1.5px] rounded-[100px]"
+                className="[box-sizing:content-box] rounded-full w-[109.606px] h-[109.606px] shrink-0 flex flex-row gap-0 justify-center items-center bg-[#101828] [border-width:3px_3px_3px_3px] [border-style:solid] [border-color:transparent] [border-image:conic-gradient(from_0deg_at_50%_50%,_#5360ff_0%,_#ffbf36_50%,_#5360ff_100%)_1] [margin:-1.5px_-1.5px_-1.5px_-1.5px] rounded-[100px]"
               >
                 <svg
                   data-pencil-name="Medal"
@@ -936,6 +936,103 @@ export default function SoulRewardsLanding() {
         </div>
         </div>
       </div>
+      <div
+        id="download"
+        data-pencil-name="App Download Section"
+        className="box-border w-full h-fit shrink-0 flex flex-col gap-[40px] justify-center items-center p-[100px_64px] bg-[#ffffff] scroll-mt-[100px]"
+      >
+        <div
+          data-pencil-name="Title"
+          className="text-[34px]/[normal] box-border w-full text-[#000000] font-[Poppins,system-ui,sans-serif] font-bold text-center"
+        >
+          Baixe o app e comece a subir de nível
+        </div>
+        <div
+          data-pencil-name="App Download Card"
+          className="box-border w-[1011.2px] max-w-full shrink-0 h-[550.959px] bg-[#5360ff] rounded-[52px] overflow-hidden relative"
+        >
+          <div
+            data-pencil-name="Text Col"
+            className="box-border w-fit h-[416px] absolute left-[100px] top-[140px] flex flex-col gap-[31.99px] justify-start items-start z-0"
+          >
+            <div
+              data-pencil-name="Title"
+              className="text-[32px]/[35px] box-border text-[#ffcf66] font-[Poppins,system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+            >
+              Faça parte da Soul!
+            </div>
+            <div
+              data-pencil-name="Description"
+              className="box-border w-[254px] h-[132.8px] shrink-0 flex flex-col gap-0 p-[2.67px_0px_0px_0px] justify-start items-start"
+            >
+              <div className="text-[16.8px]/[25px] box-border text-[#ffcf66] font-[Poppins,system-ui,sans-serif] font-bold text-left [white-space:nowrap]">
+                Baixe o app Soul Up
+              </div>
+              <div className="text-[16.8px]/[25px] box-border w-[248.34px] text-[#ffffff] font-[Inter,system-ui,sans-serif] font-normal text-left">
+                para trocar seu saldo de pontos por benefícios exclusivos e desbloquear novas missões.
+              </div>
+            </div>
+            <div
+              data-pencil-name="Store Badges"
+              className="box-border w-fit h-fit shrink-0 flex flex-row gap-[16px] justify-center items-center"
+            >
+              <a
+                href="https://apps.apple.com/us/app/soul-up/id1634272325?ct=footer"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-pencil-name="Apple Store"
+                className="box-border w-[220.35px] shrink-0 h-[72px] flex flex-row gap-[12px] p-[16.67px_20.67px] justify-start items-center bg-[#ffffff] [border:0.67px_solid_#a6a6a6] rounded-[12px] cursor-pointer"
+              >
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="box-border w-[26px] h-[26px] shrink-0">
+                  <path
+                    d="M16.365 1.43c0 1.14-.475 2.19-1.245 2.95-.87.86-2.19 1.53-3.29 1.44-.11-1.11.475-2.28 1.19-3.02.79-.83 2.19-1.44 3.345-1.37zM20.66 17.28c-.42.98-.62 1.42-1.16 2.29-.75 1.21-1.81 2.72-3.12 2.73-1.17.01-1.47-.76-3.06-.75-1.59.01-1.92.77-3.09.76-1.31-.01-2.31-1.36-3.06-2.57C4.71 16.92 3.98 13.05 5 10.43c.71-1.82 1.98-2.87 3.55-2.9 1.28-.02 2.49.86 3.27.86.78 0 2.24-1.07 3.78-.91.64.03 2.45.26 3.61 1.94-.09.06-2.15 1.26-2.13 3.75.02 2.97 2.6 3.96 2.62 3.97-.02.07-.41 1.4-1.05 2.12z"
+                    fill="#000000"
+                  />
+                </svg>
+                <div className="box-border w-fit shrink-0 h-fit flex flex-col gap-[1.33px] p-[4px_0px_0px_0px] justify-start items-start">
+                  <div className="text-[9px]/[10px] box-border text-[#666666] font-[Inter,system-ui,sans-serif] font-normal tracking-[2px] text-left [white-space:nowrap]">
+                    Disponível na
+                  </div>
+                  <div className="text-[24px]/[27px] box-border text-[#000000] font-[Poppins,system-ui,sans-serif] font-bold text-left [white-space:nowrap]">
+                    Apple Store
+                  </div>
+                </div>
+              </a>
+              <a
+                href="https://play.google.com/store/apps/details?id=com.soulprime.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-pencil-name="Google Play"
+                className="box-border w-fit shrink-0 h-[72px] flex flex-row gap-[12px] p-[16.67px_20.67px] justify-start items-center bg-[#ffffff] [border:0.67px_solid_#a6a6a6] rounded-[12px] cursor-pointer"
+              >
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="box-border w-[24px] h-[24px] shrink-0">
+                  <path d="M3.61 2.51c-.35.36-.55.92-.55 1.65v15.68c0 .73.2 1.29.56 1.65l.1.08L13.7 12v-.24L3.71 2.43l-.1.08z" fill="#00d8ff" />
+                  <path d="M17.09 15.4l-3.39-3.39v-.24l3.4-3.4.07.04 4.02 2.28c1.15.65 1.15 1.72 0 2.38l-4.03 2.29-.07.04z" fill="#ffcf66" />
+                  <path d="M17.16 15.36L13.7 11.9 3.61 22c.37.4.98.44 1.68.05l11.87-6.69" fill="#ff3a44" />
+                  <path d="M17.16 8.44L5.29 1.75c-.7-.4-1.31-.35-1.68.05L13.7 11.9l3.46-3.46z" fill="#00d854" />
+                </svg>
+                <div className="box-border w-fit shrink-0 h-fit flex flex-col gap-[1.33px] p-[4px_0px_0px_0px] justify-start items-start">
+                  <div className="text-[9px]/[10px] box-border text-[#666666] font-[Inter,system-ui,sans-serif] font-normal tracking-[2px] text-left [white-space:nowrap]">
+                    Disponível na
+                  </div>
+                  <div className="text-[24px]/[27px] box-border text-[#000000] font-[Poppins,system-ui,sans-serif] font-bold text-left [white-space:nowrap]">
+                    Google Play
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div
+            data-pencil-name="Phone Panel"
+            className="box-border w-[404.48px] max-w-full h-full absolute left-[606.71px] top-0 flex flex-row gap-0 justify-center items-center bg-[#3940bf] rounded-[0px_52px_52px_0px] overflow-hidden z-1"
+          >
+            <div
+              data-pencil-name="Phone Frame"
+              className="box-border w-[372px] h-[556px] shrink-0 bg-[url('/images/app-soul.png')] bg-no-repeat bg-[length:100%_100%]"
+            ></div>
+          </div>
+        </div>
+      </div>
       <div data-pencil-name="footer" className="box-border w-full h-[953.85px] shrink-0 bg-[#0f172a] relative">
         <div data-pencil-name="img" className="box-border w-[114px] h-[40px] absolute left-[80px] top-[64px] bg-[url('/images/logo.png')] bg-no-repeat bg-[length:100%_100%] [z-index:0]"></div>
         <div data-pencil-name="Consumo que vira acesso" className="text-[24px]/[36px] box-border absolute left-[80px] top-[140px] text-[#ffffff] font-['Aeonik_TRIAL',system-ui,sans-serif] font-semibold text-left [white-space:nowrap] [z-index:1]">
@@ -1159,9 +1256,10 @@ export default function SoulRewardsLanding() {
           data-pencil-name="CTA Col"
           className="box-border w-full h-fit shrink-0 flex flex-col gap-[12px] justify-start items-start relative [z-index:4]"
         >
-          <div
+          <a
+            href="#download-mobile"
             data-pencil-name="Primary CTA"
-            className="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[15px_24px] justify-center items-center bg-[#5360ff] rounded-[100px]"
+            className="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[15px_24px] justify-center items-center bg-[#5360ff] rounded-[100px] cursor-pointer"
           >
             <div
               data-pencil-name="Label"
@@ -1169,10 +1267,11 @@ export default function SoulRewardsLanding() {
             >
               Baixe grátis e cadastre-se
             </div>
-          </div>
-          <div
+          </a>
+          <a
+            href="#niveis-mobile"
             data-pencil-name="Secondary CTA"
-            className="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[15px_24px] justify-center items-center [outline:1px_solid_#ffffff4d] [outline-offset:-0.5px] rounded-[100px]"
+            className="box-border w-full h-fit shrink-0 flex flex-row gap-0 p-[15px_24px] justify-center items-center [outline:1px_solid_#ffffff4d] [outline-offset:-0.5px] rounded-[100px] cursor-pointer"
           >
             <div
               data-pencil-name="Label"
@@ -1180,12 +1279,13 @@ export default function SoulRewardsLanding() {
             >
               Como funciona
             </div>
-          </div>
+          </a>
         </div>
       </div>
       <div
+        id="niveis-mobile"
         data-pencil-name="Tiers Section (Mobile)"
-        className="box-border w-full h-fit shrink-0 flex flex-col gap-[12px] p-[56px_24px] justify-start items-center bg-[#ffffff] overflow-hidden"
+        className="box-border w-full h-fit shrink-0 flex flex-col gap-[12px] p-[56px_24px] justify-start items-center bg-[#ffffff] overflow-hidden scroll-mt-[70px]"
       >
         <div
           data-pencil-name="Eyebrow"
@@ -1364,8 +1464,9 @@ export default function SoulRewardsLanding() {
         </div>
       </div>
       <div
+        id="pontos-mobile"
         data-pencil-name="Sources Section (Mobile)"
-        className="box-border w-full h-fit shrink-0 flex flex-col gap-[20px] p-[56px_24px] justify-start items-center bg-[#ffffff] overflow-hidden"
+        className="box-border w-full h-fit shrink-0 flex flex-col gap-[20px] p-[56px_24px] justify-start items-center bg-[#ffffff] overflow-hidden scroll-mt-[70px]"
       >
         <div
           data-pencil-name="Eyebrow"
@@ -1866,8 +1967,9 @@ export default function SoulRewardsLanding() {
         </div>
       </div>
       <div
+        id="missoes-mobile"
         data-pencil-name="Missões Soul - Vertical"
-        className="box-border w-full h-fit shrink-0 flex flex-col gap-[10px] p-[56px_24px] justify-start items-center bg-[#ffffff]"
+        className="box-border w-full h-fit shrink-0 flex flex-col gap-[10px] p-[56px_24px] justify-start items-center bg-[#ffffff] scroll-mt-[70px]"
       >
         <div
           data-pencil-name="Eyebrow"
@@ -2112,6 +2214,103 @@ export default function SoulRewardsLanding() {
         </div>
       </div>
       <div
+        id="download-mobile"
+        data-pencil-name="App Download Section (Mobile)"
+        className="box-border w-full h-fit shrink-0 flex flex-col gap-[24px] justify-start items-center p-[48px_20px] bg-[#ffffff] scroll-mt-[70px]"
+      >
+        <div
+          data-pencil-name="Title"
+          className="text-[34px]/[normal] box-border w-full text-[#000000] font-[Poppins,system-ui,sans-serif] font-bold text-center"
+        >
+          Baixe o app e comece a subir de nível
+        </div>
+        <div
+          data-pencil-name="App Download Card"
+          className="box-border w-full shrink-0 flex flex-col justify-start items-start bg-[#5360ff] rounded-[32px] overflow-hidden relative"
+        >
+          <div
+            data-pencil-name="Phone Panel"
+            className="box-border w-full h-[200px] shrink-0 bg-[#3940bf] flex flex-row justify-center items-center"
+          >
+            <div
+              data-pencil-name="Phone Frame"
+              className="box-border w-[134px] h-[200px] shrink-0 bg-[url('/images/app-soul.png')] bg-no-repeat bg-[length:100%_100%]"
+            ></div>
+          </div>
+          <div
+            data-pencil-name="Text Col"
+            className="box-border w-full h-fit shrink-0 flex flex-col gap-[20px] p-[32px_24px] justify-start items-start"
+          >
+            <div
+              data-pencil-name="Title"
+              className="text-[24px]/[28px] box-border text-[#ffcf66] font-[Poppins,system-ui,sans-serif] font-bold text-left"
+            >
+              Faça parte da Soul!
+            </div>
+            <div
+              data-pencil-name="Description"
+              className="box-border w-full h-fit shrink-0 flex flex-col gap-[6px] justify-start items-start"
+            >
+              <div className="text-[15px]/[22px] box-border text-[#ffcf66] font-[Poppins,system-ui,sans-serif] font-bold text-left">
+                Baixe o app Soul Up
+              </div>
+              <div className="text-[15px]/[22px] box-border w-full text-[#ffffff] font-[Inter,system-ui,sans-serif] font-normal text-left">
+                para trocar seu saldo de pontos por benefícios exclusivos e desbloquear novas missões.
+              </div>
+            </div>
+            <div
+              data-pencil-name="Store Badges"
+              className="box-border w-full h-fit shrink-0 flex flex-col gap-[12px] justify-start items-start"
+            >
+              <a
+                href="https://apps.apple.com/us/app/soul-up/id1634272325?ct=footer"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-pencil-name="Apple Store"
+                className="box-border w-full shrink-0 h-fit flex flex-row gap-[12px] p-[14px_18px] justify-start items-center bg-[#ffffff] [border:0.67px_solid_#a6a6a6] rounded-[12px] cursor-pointer"
+              >
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="box-border w-[22px] h-[22px] shrink-0">
+                  <path
+                    d="M16.365 1.43c0 1.14-.475 2.19-1.245 2.95-.87.86-2.19 1.53-3.29 1.44-.11-1.11.475-2.28 1.19-3.02.79-.83 2.19-1.44 3.345-1.37zM20.66 17.28c-.42.98-.62 1.42-1.16 2.29-.75 1.21-1.81 2.72-3.12 2.73-1.17.01-1.47-.76-3.06-.75-1.59.01-1.92.77-3.09.76-1.31-.01-2.31-1.36-3.06-2.57C4.71 16.92 3.98 13.05 5 10.43c.71-1.82 1.98-2.87 3.55-2.9 1.28-.02 2.49.86 3.27.86.78 0 2.24-1.07 3.78-.91.64.03 2.45.26 3.61 1.94-.09.06-2.15 1.26-2.13 3.75.02 2.97 2.6 3.96 2.62 3.97-.02.07-.41 1.4-1.05 2.12z"
+                    fill="#000000"
+                  />
+                </svg>
+                <div className="box-border w-fit shrink-0 h-fit flex flex-col gap-[1.33px] justify-start items-start">
+                  <div className="text-[8px]/[10px] box-border text-[#666666] font-[Inter,system-ui,sans-serif] font-normal tracking-[2px] text-left [white-space:nowrap]">
+                    Disponível na
+                  </div>
+                  <div className="text-[18px]/[21px] box-border text-[#000000] font-[Poppins,system-ui,sans-serif] font-bold text-left [white-space:nowrap]">
+                    Apple Store
+                  </div>
+                </div>
+              </a>
+              <a
+                href="https://play.google.com/store/apps/details?id=com.soulprime.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-pencil-name="Google Play"
+                className="box-border w-full shrink-0 h-fit flex flex-row gap-[12px] p-[14px_18px] justify-start items-center bg-[#ffffff] [border:0.67px_solid_#a6a6a6] rounded-[12px] cursor-pointer"
+              >
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="box-border w-[20px] h-[20px] shrink-0">
+                  <path d="M3.61 2.51c-.35.36-.55.92-.55 1.65v15.68c0 .73.2 1.29.56 1.65l.1.08L13.7 12v-.24L3.71 2.43l-.1.08z" fill="#00d8ff" />
+                  <path d="M17.09 15.4l-3.39-3.39v-.24l3.4-3.4.07.04 4.02 2.28c1.15.65 1.15 1.72 0 2.38l-4.03 2.29-.07.04z" fill="#ffcf66" />
+                  <path d="M17.16 15.36L13.7 11.9 3.61 22c.37.4.98.44 1.68.05l11.87-6.69" fill="#ff3a44" />
+                  <path d="M17.16 8.44L5.29 1.75c-.7-.4-1.31-.35-1.68.05L13.7 11.9l3.46-3.46z" fill="#00d854" />
+                </svg>
+                <div className="box-border w-fit shrink-0 h-fit flex flex-col gap-[1.33px] justify-start items-start">
+                  <div className="text-[8px]/[10px] box-border text-[#666666] font-[Inter,system-ui,sans-serif] font-normal tracking-[2px] text-left [white-space:nowrap]">
+                    Disponível na
+                  </div>
+                  <div className="text-[18px]/[21px] box-border text-[#000000] font-[Poppins,system-ui,sans-serif] font-bold text-left [white-space:nowrap]">
+                    Google Play
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
         data-pencil-name="Footer"
         className="box-border w-full h-fit shrink-0 flex flex-col gap-[20px] p-[40px_24px] justify-start items-start bg-[#0f172a]"
       >
@@ -2131,30 +2330,27 @@ export default function SoulRewardsLanding() {
           data-pencil-name="Links"
           className="box-border w-full h-fit shrink-0 flex flex-col gap-[12px] justify-start items-start"
         >
-          <div
+          <a
+            href="#pontos-mobile"
             data-pencil-name="Resgatar pontos"
-            className="text-[13px]/[normal] box-border text-[#cbd2e0] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+            className="text-[13px]/[normal] box-border text-[#cbd2e0] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap] cursor-pointer"
           >
             Resgatar pontos
-          </div>
-          <div
+          </a>
+          <a
+            href="#missoes-mobile"
             data-pencil-name="Ganhe pontos"
-            className="text-[13px]/[normal] box-border text-[#cbd2e0] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+            className="text-[13px]/[normal] box-border text-[#cbd2e0] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap] cursor-pointer"
           >
             Ganhe pontos
-          </div>
-          <div
+          </a>
+          <a
+            href="#niveis-mobile"
             data-pencil-name="Níveis"
-            className="text-[13px]/[normal] box-border text-[#cbd2e0] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+            className="text-[13px]/[normal] box-border text-[#cbd2e0] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap] cursor-pointer"
           >
             Níveis
-          </div>
-          <div
-            data-pencil-name="Perguntas frequentes"
-            className="text-[13px]/[normal] box-border text-[#cbd2e0] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
-          >
-            Perguntas frequentes
-          </div>
+          </a>
         </div>
         <div
           data-pencil-name="divider"
