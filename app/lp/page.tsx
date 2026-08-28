@@ -1114,15 +1114,33 @@ export default function SoulRewardsLanding() {
       </div>
       <div
         data-pencil-name="Hero"
-        className="box-border w-full h-fit shrink-0 flex flex-col gap-[18px] p-[48px_24px_56px_24px] justify-start items-start [background-image:radial-gradient(ellipse_70%_70%_at_70%_20%,_#3a2a6e_0%,_#0f172a_50%,_#020617_100%)] bg-no-repeat bg-[length:100%_100%] overflow-hidden relative"
+        className="box-border w-full h-fit shrink-0 flex flex-col gap-[18px] p-[48px_24px_56px_24px] justify-start items-start bg-[#020617] overflow-hidden relative"
       >
+        <svg
+          data-pencil-name="Hero Image"
+          viewBox="-224.9600067138672 -9.060999870300293 636.3679962158203 501.0609998703003"
+          preserveAspectRatio="none"
+          xmlns="http://www.w3.org/2000/svg"
+          className="box-border w-[636.368px] h-[501.061px] absolute left-[-246.96px] top-[-9.061px] overflow-visible [z-index:0]"
+        >
+          <defs>
+            <clipPath id="hero-mobile-clip">
+              <path d="M25.988 -9.061 L411.408 0 L411.408 492 L-224.96 484.51 L25.988 -9.061 Z"></path>
+            </clipPath>
+          </defs>
+          <image
+            x="-224.96"
+            y="-9.061"
+            width="636.368"
+            height="501.061"
+            href="/images/hero.png"
+            preserveAspectRatio="xMidYMid slice"
+            clipPath="url(#hero-mobile-clip)"
+          ></image>
+        </svg>
         <div
-          data-pencil-name="Glow Magenta"
-          className="box-border w-[260px] h-[260px] opacity-[0.35] [filter:blur(40px)] absolute left-[220px] top-[-80px] bg-[#e42a8e] rounded-full [z-index:0]"
-        ></div>
-        <div
-          data-pencil-name="Glow Blue"
-          className="box-border w-[220px] h-[220px] opacity-[0.35] [filter:blur(35px)] absolute left-[-80px] top-[160px] bg-[#5360ff] rounded-full [z-index:1]"
+          data-pencil-name="Hero Image Overlay"
+          className="box-border w-full h-[492px] absolute left-0 top-0 [background-image:linear-gradient(90deg,_#170f3359_0%,_#170f3340_30%,_#170f3373_65%,_#170f33e6_100%)] bg-no-repeat bg-[length:100%_100%] [z-index:1]"
         ></div>
         <div
           data-pencil-name="Headline"
